@@ -1,0 +1,2171 @@
+[
+  {
+    "partner": "Shopee",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/shopee/PEE"
+  },
+  {
+    "partner": "Casas Bahia",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/casas-bahia/CSB"
+  },
+  {
+    "partner": "Magalu",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/magalu/MZL"
+  },
+  {
+    "partner": "Mercado Livre",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/mercado-livre/MCL"
+  },
+  {
+    "partner": "Fast Shop",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
+  },
+  {
+    "partner": "Pontofrio",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/pontofrio/PTF"
+  },
+  {
+    "partner": "Renner",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/renner/RNN"
+  },
+  {
+    "partner": "Carrefour Mercado",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour/CRM"
+  },
+  {
+    "partner": "Beleza na web",
+    "oldPoints": 1,
+    "newPoints": 8,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/beleza-na-web/BLZ"
+  },
+  {
+    "partner": "CEA",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/cea/CEA"
+  },
+  {
+    "partner": "Extra",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/extra/EXT"
+  },
+  {
+    "partner": "Natura",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/natura/NTR"
+  },
+  {
+    "partner": "Hoteis com",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hoteis/HTC"
+  },
+  {
+    "partner": "O Boticario",
+    "oldPoints": 1,
+    "newPoints": 12,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/o-boticario/BOT"
+  },
+  {
+    "partner": "Netshoes",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/netshoes/NTS"
+  },
+  {
+    "partner": "Riachuelo",
+    "oldPoints": 1,
+    "newPoints": 7,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/riachuelo/RCH"
+  },
+  {
+    "partner": "Farmacias App",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/farmacias-app/NCC"
+  },
+  {
+    "partner": "Centauro",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/centauro/CEN"
+  },
+  {
+    "partner": "Petlove",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/pet-love/PLV"
+  },
+  {
+    "partner": "Insider Store",
+    "oldPoints": 1,
+    "newPoints": 18,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/insider-store/INS"
+  },
+  {
+    "partner": "Drogaria Sao Paulo",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/drogaria-sao-paulo/DPS"
+  },
+  {
+    "partner": "Carrefour Shopping",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/carrefour-shopping/CRF"
+  },
+  {
+    "partner": "Camicado",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/camicado/CMC"
+  },
+  {
+    "partner": "Petz",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/petz/PTZ"
+  },
+  {
+    "partner": "Nike",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/nike/NIK"
+  },
+  {
+    "partner": "Drogarias Pacheco",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/drogarias-pacheco/DPC"
+  },
+  {
+    "partner": "Localiza",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/localiza/LCR"
+  },
+  {
+    "partner": "Hering",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hering/HRG"
+  },
+  {
+    "partner": "Sam's Club",
+    "oldPoints": 1,
+    "newPoints": 25,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB"
+  },
+  {
+    "partner": "Dafiti",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/dafiti/DAF"
+  },
+  {
+    "partner": "Época Cosméticos",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/epoca-cosmeticos/EPC"
+  },
+  {
+    "partner": "ClickBus",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/clickbus/CLK"
+  },
+  {
+    "partner": "Avon",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/avon/AVN"
+  },
+  {
+    "partner": "Sephora",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/sephora/SPR"
+  },
+  {
+    "partner": "Eudora",
+    "oldPoints": 1,
+    "newPoints": 7,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/eudora/EUD"
+  },
+  {
+    "partner": "Decathlon",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/decathlon/DCH"
+  },
+  {
+    "partner": "Movida",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/movida/MOV"
+  },
+  {
+    "partner": "Midea",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/midea/MDI"
+  },
+  {
+    "partner": "Claro",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/claro/CLA"
+  },
+  {
+    "partner": "Sam's Club  Ecommerce",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club-e-commerce/ECO"
+  },
+  {
+    "partner": "LIVE!",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/live-oficial/LVE"
+  },
+  {
+    "partner": "Angeloni",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/angeloni/AGE"
+  },
+  {
+    "partner": "Havaianas",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/havaianas/ALP"
+  },
+  {
+    "partner": "Reserva",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/reserva/RES"
+  },
+  {
+    "partner": "Olympikus",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/olympikus/OVC"
+  },
+  {
+    "partner": "AMOBELEZA",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/amobeleza/AMO"
+  },
+  {
+    "partner": "Kabum!",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/kabum/KBM"
+  },
+  {
+    "partner": "ADCOS",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/adcos/SPA"
+  },
+  {
+    "partner": "Beto Carrero World",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/beto-carrero/JBW"
+  },
+  {
+    "partner": "Hope",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hope/HPE"
+  },
+  {
+    "partner": "Buser",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/buser/BSR"
+  },
+  {
+    "partner": "Consorcio Magalu",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/consorcio-magalu/MGC"
+  },
+  {
+    "partner": "Coffee Mais",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/coffee-mais/CFF"
+  },
+  {
+    "partner": "Globoplay",
+    "oldPoints": 1,
+    "newPoints": 8,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/globoplay/GLB"
+  },
+  {
+    "partner": "Crocs",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/crocs/CRO"
+  },
+  {
+    "partner": "Abelha Rainha",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/abelha-rainha/BLH"
+  },
+  {
+    "partner": "Mizuno",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mizuno/VMZ"
+  },
+  {
+    "partner": "Unidas",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/unidas/UND"
+  },
+  {
+    "partner": "Granado",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/granado/CGN"
+  },
+  {
+    "partner": "Bagaggio",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/bagaggio/BAG"
+  },
+  {
+    "partner": "TIM",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/tim/TIM"
+  },
+  {
+    "partner": "Vivara",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/vivara/VVR"
+  },
+  {
+    "partner": "Posthaus",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/posthaus/PTH"
+  },
+  {
+    "partner": "Assist Card SeguroViagem",
+    "oldPoints": 1,
+    "newPoints": 12,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/assist-card-seguros/ASC"
+  },
+  {
+    "partner": "Under Armour",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/under-armour/VCA"
+  },
+  {
+    "partner": "Asics",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/asics/ACS"
+  },
+  {
+    "partner": "Morana",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/morana/MRN"
+  },
+  {
+    "partner": "Quem Disse, Berenice?",
+    "oldPoints": 1,
+    "newPoints": 7,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/quem-disse-berenice/QDB"
+  },
+  {
+    "partner": "Loungerie",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/loungerie/LGR"
+  },
+  {
+    "partner": "Max Titanium",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/max-titanium/SUP"
+  },
+  {
+    "partner": "Go case",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/gocase/GCS"
+  },
+  {
+    "partner": "Allianz",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/allianz/ALZ"
+  },
+  {
+    "partner": "New Balance",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/new-balance/NWB"
+  },
+  {
+    "partner": "Loccitane au Bresil",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/loccitane-au-bresil/LCC"
+  },
+  {
+    "partner": "Bibi",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/bibi-calcados/BBB"
+  },
+  {
+    "partner": "Puket",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/puket/PKT"
+  },
+  {
+    "partner": "Mondaine",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mondaine/MDN"
+  },
+  {
+    "partner": "Dudalina",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/dudalina/DDL"
+  },
+  {
+    "partner": "Beep",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/beep/BEP"
+  },
+  {
+    "partner": "Democrata",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/democrata/DMC"
+  },
+  {
+    "partner": "Fila",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/fila/FLA"
+  },
+  {
+    "partner": "Colcci",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/colcci/GAM"
+  },
+  {
+    "partner": "LE LIS",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/lelis/LLB"
+  },
+  {
+    "partner": "Converse",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/converse/CCL"
+  },
+  {
+    "partner": "PneuStore",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/pneu-store/CPX"
+  },
+  {
+    "partner": "Truss",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/truss/TUS"
+  },
+  {
+    "partner": "elbo",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/elbo/ELB"
+  },
+  {
+    "partner": "Seculus",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/seculus/SCL"
+  },
+  {
+    "partner": "SulAmérica Seguro Viagem",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sulamerica-seguro-viagem/SUL"
+  },
+  {
+    "partner": "Samsonite",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/samsonite/SMS"
+  },
+  {
+    "partner": "Vult",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/vult/VUL"
+  },
+  {
+    "partner": "Loccitane",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/loccitane/PRV"
+  },
+  {
+    "partner": "FaberCastell",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/faber-castell/FBC"
+  },
+  {
+    "partner": "Easy Live",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/easy-live/ESL"
+  },
+  {
+    "partner": "Zee.Dog",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/zeedog/ZDG"
+  },
+  {
+    "partner": "Malwee",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/malwee/MLW"
+  },
+  {
+    "partner": "Osklen",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/osklen/OSK"
+  },
+  {
+    "partner": "Zattini",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/zattini/ZTN"
+  },
+  {
+    "partner": "EDP",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/edp/EDP"
+  },
+  {
+    "partner": "BO.BÔ",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/bobo/RBO"
+  },
+  {
+    "partner": "Foco",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/foco/FOC"
+  },
+  {
+    "partner": "Mistral",
+    "oldPoints": 1,
+    "newPoints": 8,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mistral/MIS"
+  },
+  {
+    "partner": "Dr Jones",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/dr-jones/DRJ"
+  },
+  {
+    "partner": "Tokio Marine Seguros",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/tokio-marine/TOM"
+  },
+  {
+    "partner": "Seus Ingressos",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/seus-ingressos/SIN"
+  },
+  {
+    "partner": "Ciclic Seguro Viagem",
+    "oldPoints": 1,
+    "newPoints": 13,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/ciclic/CIC"
+  },
+  {
+    "partner": "Seguro Viagem Bradesco",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/seguro-viagem-bradesco/BVP"
+  },
+  {
+    "partner": "Localiza Meoo",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/localiza-meoo/LFL"
+  },
+  {
+    "partner": "Guess",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/guess/GSS"
+  },
+  {
+    "partner": "Estoque",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/estoque/RTQ"
+  },
+  {
+    "partner": "Café Orfeu",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/cafe-orfeu/CFO"
+  },
+  {
+    "partner": "Basicamente",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/basicamente/BSM"
+  },
+  {
+    "partner": "Tia Sônia",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/tia-sonia/AMT"
+  },
+  {
+    "partner": "John John",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/john-john/JOH"
+  },
+  {
+    "partner": "O.U.i Paris",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/o.u.i-paris/OUI"
+  },
+  {
+    "partner": "Gazin",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/gazin/GZN"
+  },
+  {
+    "partner": "Imaginarium",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/imaginarium/IMG"
+  },
+  {
+    "partner": "Forever Liss",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/forever-liss/LSS"
+  },
+  {
+    "partner": "Oceane",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/oceane/OCN"
+  },
+  {
+    "partner": "Probiótica",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/probiotica/PBT"
+  },
+  {
+    "partner": "Quero Passagem",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/quero-passagem/QPV"
+  },
+  {
+    "partner": "Mycon Consórcio Digital",
+    "oldPoints": 1,
+    "newPoints": 32,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mycon/MYC"
+  },
+  {
+    "partner": "Lacoste",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/lacoste/LCT"
+  },
+  {
+    "partner": "Beach Park Hospedagens",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/beach-park/BPK"
+  },
+  {
+    "partner": "Technos",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/technos/TEC"
+  },
+  {
+    "partner": "Mobills",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mobills/MBS"
+  },
+  {
+    "partner": "Liz",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/liz/CMR"
+  },
+  {
+    "partner": "Beach Park Ingressos",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/beach-park/BHP"
+  },
+  {
+    "partner": "Meia Sola",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/meia-sola/MSA"
+  },
+  {
+    "partner": "Frigelar",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/frigelar/FRG"
+  },
+  {
+    "partner": "Mobly",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mobly/MBY"
+  },
+  {
+    "partner": "Buddha Spa",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/buddha-spa/BDH"
+  },
+  {
+    "partner": "Hope Resort",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hope-resort/RST"
+  },
+  {
+    "partner": "Studio Z",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/studioz/STZ"
+  },
+  {
+    "partner": "Portallar",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/portallar/PLL"
+  },
+  {
+    "partner": "Bulbe Energia",
+    "oldPoints": 1,
+    "newPoints": 12,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/bulbe/BLB"
+  },
+  {
+    "partner": "Liga Vitória Consórcio",
+    "oldPoints": 1,
+    "newPoints": 35,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/liga-vitoria/LVC"
+  },
+  {
+    "partner": "Coris",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/coris/CRS"
+  },
+  {
+    "partner": "Salinas",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/salinas/SLN"
+  },
+  {
+    "partner": "Monte Carlo",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/montecarlo/MCV"
+  },
+  {
+    "partner": "Individual",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/individual/IND"
+  },
+  {
+    "partner": "Bombay Herbs & Spices",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/bombay-herbse-spices/BBH"
+  },
+  {
+    "partner": "Cestas Michelli",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/cestas-michelli/MCH"
+  },
+  {
+    "partner": "Giuliana Flores",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/giuliana-flores/GFL"
+  },
+  {
+    "partner": "Speedo",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/speedo/SPD"
+  },
+  {
+    "partner": "Divvino",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/divvino/AGN"
+  },
+  {
+    "partner": "Cartão de Todos",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/cartao-de-todos/TOD"
+  },
+  {
+    "partner": "Fóssil",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fossil/SCS"
+  },
+  {
+    "partner": "Hot Beach",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hot-beach/HBC"
+  },
+  {
+    "partner": "Ellus",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/ellus/ELS"
+  },
+  {
+    "partner": "avis",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/avis/VNT"
+  },
+  {
+    "partner": "Agaxtur Cruzeiros",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/cruzeiros-agaxtur/AGX"
+  },
+  {
+    "partner": "Basico.com",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/basico/BSC"
+  },
+  {
+    "partner": "Pura Vida",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/puravida/PUR"
+  },
+  {
+    "partner": "TripChip",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/tripchip/SKA"
+  },
+  {
+    "partner": "Horas Magicas",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/horas-magicas/HMG"
+  },
+  {
+    "partner": "Viajar",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/viajar/VJR"
+  },
+  {
+    "partner": "Euro",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/euro/EUR"
+  },
+  {
+    "partner": "Porto Seguro",
+    "oldPoints": 1,
+    "newPoints": 8,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/portoseguro/POT"
+  },
+  {
+    "partner": "MedSênior",
+    "oldPoints": 1,
+    "newPoints": 7,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/medsenior/MED"
+  },
+  {
+    "partner": "Zee.Now",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/zee.now/ZNW"
+  },
+  {
+    "partner": "Embracon",
+    "oldPoints": 1,
+    "newPoints": 11,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/embracon/EMB "
+  },
+  {
+    "partner": "Shoestock",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/shoestock/NSC"
+  },
+  {
+    "partner": "Piatan Natural",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/piatan-natural/PAT"
+  },
+  {
+    "partner": "Umbro",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/umbro/FIL"
+  },
+  {
+    "partner": "LEGO",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/lego/LEG"
+  },
+  {
+    "partner": "Grupo Dreams",
+    "oldPoints": 1,
+    "newPoints": 4,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/grupo-dreams/DRT"
+  },
+  {
+    "partner": "Hering Outlet",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hering-outlet/OUT"
+  },
+  {
+    "partner": "Budget",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/budget/VBU"
+  },
+  {
+    "partner": "Richards",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/richards/IRC"
+  },
+  {
+    "partner": "SulAmérica Plano Odonto",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/sulamerica-seguro-odonto/SUO"
+  },
+  {
+    "partner": "Bradesco Capitalização",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/bradesco-capitalizacao/CLZ"
+  },
+  {
+    "partner": "Universal Assistance – Seguro Viagem",
+    "oldPoints": 1,
+    "newPoints": 10,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/universal-assistance/AST"
+  },
+  {
+    "partner": "Summerville",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/summerville/PPH"
+  },
+  {
+    "partner": "Dufrio",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/dufrio/DUF"
+  },
+  {
+    "partner": "ACER",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/acer/ACE"
+  },
+  {
+    "partner": "Nars",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/nars/NRS"
+  },
+  {
+    "partner": "Petlove Saúde",
+    "oldPoints": 1,
+    "newPoints": 30,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/pet-love-saude/TTM"
+  },
+  {
+    "partner": "Baianão",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/baianao/BNM"
+  },
+  {
+    "partner": "Quintess",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/quintess/LHS"
+  },
+  {
+    "partner": "Alura",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/alura/ALU"
+  },
+  {
+    "partner": "Shiseido",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/shiseido/SHS"
+  },
+  {
+    "partner": "Ciclic Seguro Celular",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/ciclic-celular/CEL"
+  },
+  {
+    "partner": "Beyoung",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/beyoung/BYG"
+  },
+  {
+    "partner": "Oxford",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/oxford/OXF"
+  },
+  {
+    "partner": "Estapar",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/estapar/EST"
+  },
+  {
+    "partner": "Bobstore",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/bobstore/IBB"
+  },
+  {
+    "partner": "Luxury Loyalty",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/luxury-loyalty/LLY"
+  },
+  {
+    "partner": "Zissou",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/zissou/ZSS"
+  },
+  {
+    "partner": "Portal das Malas",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/portal-das-malas/PDM"
+  },
+  {
+    "partner": "Yvy",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/yvy/YVY"
+  },
+  {
+    "partner": "Cabana Magazine",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/cabana-magazine/GRM"
+  },
+  {
+    "partner": "Reservecar",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/reserve-car/RSC"
+  },
+  {
+    "partner": "Thule",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/thule/THL"
+  },
+  {
+    "partner": "Qcompra",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/qcompra/QCP"
+  },
+  {
+    "partner": "Sixt",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/sixt/SXT"
+  },
+  {
+    "partner": "MAPFRE Seguro Auto",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mapfre/MPF"
+  },
+  {
+    "partner": "HERO SEGURO VIAGEM",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hero/HRH"
+  },
+  {
+    "partner": "VR Collezioni",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/vr-collezioni/VRC"
+  },
+  {
+    "partner": "Coliseu",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/coliseu/CLS"
+  },
+  {
+    "partner": "QueroQuero",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/quero-quero/LQQ"
+  },
+  {
+    "partner": "Dako",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/dako/DKO"
+  },
+  {
+    "partner": "Cook Eletroraro",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/cook-eletroraro/COK"
+  },
+  {
+    "partner": "Mobifácil",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/mobifacil/MOB"
+  },
+  {
+    "partner": "Wise UP",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/wise-up/WSP"
+  },
+  {
+    "partner": "Klubi Viagem",
+    "oldPoints": 1,
+    "newPoints": 50,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/klubi-viagem/VIA"
+  },
+  {
+    "partner": "Trocafy",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/trocafy/ALD"
+  },
+  {
+    "partner": "Top Móveis",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/top-moveis/TMS"
+  },
+  {
+    "partner": "Spicy",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/spicy/MCB"
+  },
+  {
+    "partner": "Klubi Auto",
+    "oldPoints": 1,
+    "newPoints": 50,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/klubi-auto/AUT "
+  },
+  {
+    "partner": "Klabin ForYou",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/klabin/KLB"
+  },
+  {
+    "partner": "Next Seguro Viagem",
+    "oldPoints": 1,
+    "newPoints": 15,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/next/NXE"
+  },
+  {
+    "partner": "Guldi",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/guldi/GUL"
+  },
+  {
+    "partner": "Creditas",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/creditas/CRD"
+  },
+  {
+    "partner": "Maltacor",
+    "oldPoints": 1,
+    "newPoints": 5,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/maltacor/MAL"
+  },
+  {
+    "partner": "Pado",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/pado/PDO"
+  },
+  {
+    "partner": "Liga Vitória Seguro Auto",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/liga-vitoria-auto/LSA"
+  },
+  {
+    "partner": "Hero Seguro Celular",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/hero-seguro-celular/CLE"
+  },
+  {
+    "partner": "Liga Vitória  Seguro de Viagem",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/liga-vitoria-viagem/LSG"
+  },
+  {
+    "partner": "PerfectDraft (Ambev)",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/perfec-tdraft/ABV"
+  },
+  {
+    "partner": "Universal Music",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/universalmusic/UVS"
+  },
+  {
+    "partner": "Scuddo Seguro Celular",
+    "oldPoints": 1,
+    "newPoints": 9,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/scudoo/SIO"
+  },
+  {
+    "partner": "MaxRacer",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/max-racer/BCI"
+  },
+  {
+    "partner": "Home Angels",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/home-angels/ZAI"
+  },
+  {
+    "partner": "Oficina",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/oficina/RZZ"
+  },
+  {
+    "partner": "Liga Vitória Seguro Residencial",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/liga-vitoria-residencial/LSR"
+  },
+  {
+    "partner": "Klubi Imóvel",
+    "oldPoints": 1,
+    "newPoints": 50,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/klubi-imovel/IMO"
+  },
+  {
+    "partner": "Seguro Residencial MAPFRE",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/mapfre-residencial/MSR"
+  },
+  {
+    "partner": "Suhai Seguradora",
+    "oldPoints": 1,
+    "newPoints": 2,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/suhai/SUH"
+  },
+  {
+    "partner": "Klubi Moto",
+    "oldPoints": 1,
+    "newPoints": 50,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/klubi-moto/MOT"
+  },
+  {
+    "partner": "Liga Vitória Seguro Moto",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/liga-vitoria-moto/LSM"
+  },
+  {
+    "partner": "Liga Vitória Seguro de Vida",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/liga-vitoria/LSV"
+  },
+  {
+    "partner": "Assinatura Coffee Mais",
+    "oldPoints": 1,
+    "newPoints": 6,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/assinatura-coffemais/ASS"
+  },
+  {
+    "partner": "Bradesco Consórcios",
+    "oldPoints": 1,
+    "newPoints": 50,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/bradesco-consorcios/BCS"
+  },
+  {
+    "partner": "Carters",
+    "oldPoints": 1,
+    "newPoints": 3,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/carters/CTS"
+  },
+  {
+    "partner": "Cinemark",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/voucher-eletronico-cinemark-2d-imediato/produto/PRD4178877?skuId=SKU5194063"
+  },
+  {
+    "partner": "Civitatis",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/civitatis/CIV"
+  },
+  {
+    "partner": "Hotel Nacional",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://livelo.com.br/juntar-pontos/parceiros/hotel-nacional/WHN"
+  },
+  {
+    "partner": "Klubi Celular",
+    "oldPoints": 1,
+    "newPoints": 50,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/juntar-pontos/parceiros/klubi-celular/KLU"
+  },
+  {
+    "partner": "Outback",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/vale-presente-outback-imediato/produto/PRD4178865?skuId=SKU5194564&algoliaIndex=catalog&algoliaQueryID=95b8e74263a9a98fbeca689801f811c3"
+  },
+  {
+    "partner": "Playstation",
+    "oldPoints": 1,
+    "newPoints": 1,
+    "active": true,
+    "startsAt": "Hoje",
+    "endsAt": "Em breve",
+    "link": "https://www.livelo.com.br/playstation-store/produto/PRD4086994?skuId=SKU5074715&algoliaIndex=catalog&algoliaQueryID=72102e6d45348adc141a7107904f9c5f"
+  }
+]
